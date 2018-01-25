@@ -35,7 +35,7 @@
    * Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
    * Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points. Make use of vector math to change the length and angle of the segments of the shape.
 
-3. There are also more exercises in [The Nature of Code Introduction(http://natureofcode.com/book/introduction/).
+3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
 
 ### Directions
    * Document your work on the web and link to it below.  
