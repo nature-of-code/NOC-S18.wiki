@@ -1,3 +1,4 @@
+1. Review [week 1 materials](https://github.com/shiffman/NOC-S18/tree/master/week1)
 1. Sign up for the [class mailing list](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/natureofcode). 
 1. Using the random walker as a model, develop a program that experiments with motion. Some ideas we talked about in class (and more).
    * Use a random walker to "paint" colors.
@@ -9,19 +10,17 @@
    * Try implement the random walk known as [a Levy Flight](http://en.wikipedia.org/wiki/L%C3%A9vy_flight).
    * Create an array of `Walker` objects. Try adding a new object when you click the mouse.
    * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior? Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and white primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
-2. Apply the rules of motion to another medium of expression: sound, color, number, scale...
-   * Walk through RGB or HSB space (as opposed to XYZ)
-   * Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
-   * Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
-   * Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points.
-
-3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
+   * Another way of thinking about the assignment is to apply the rules of motion to another medium of expression: sound, color, number, scale...
+       * Walk through RGB or HSB space (as opposed to XYZ)
+       * Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
+       * Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
+       * Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points.
 
 ### Directions
    * Document your work on the web and link to it below.  
-   * If you are using Processing or some other offline tool, add a <b>copy</b> of your work to [our shared Google Drive folder](https://drive.google.com/open?id=1hidrA_VR5FBiU-wQ-5272Q1k4TyUs-0u).  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
+   * If you are using Processing or some other offline tool, add a <b>copy</b> of your code to [our shared Google Drive folder](https://drive.google.com/open?id=1hidrA_VR5FBiU-wQ-5272Q1k4TyUs-0u).  If you are using the [p5.js web editor](alpha.editor.p5js.org) or other online editor like [codepen](http://codepen.io/), you do not need to share your code this way.
    * Try to post by 10am the day of class if at all possible.
-   * Add any questions below:
+   * Add a questions below!
 
 ### Questions
 * your question here -- your name (optional)
