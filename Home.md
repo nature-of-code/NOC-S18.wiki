@@ -1,5 +1,6 @@
 # Assignments
 * [Week 1](https://github.com/shiffman/NOC-S18/wiki/Homework-1)
+* [Week 2](https://github.com/shiffman/NOC-S18/wiki/Homework-2)
 
 # Other
 * [Web Editor Example Links](https://github.com/shiffman/NOC-S18/wiki/Web-Editor-Examples)
