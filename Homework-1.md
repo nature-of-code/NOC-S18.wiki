@@ -26,6 +26,7 @@
 * your question here -- your name (optional)
    * an answer will appear here
 * Do I have to use WEBGL for creating a 3D random walker? - Effy
+* Is the RNG in p5.js real random or pseudo-randomness - Heng
 
 ### Post your work
 * Name -- [project name](project url) 
