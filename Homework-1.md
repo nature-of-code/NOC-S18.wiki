@@ -45,4 +45,4 @@
 * Yeonhee -- [Cat tracks](http://www.yeonheelee.com/week-01-random-walk/) | [Full-screen](https://yeony102.github.io/NOC2018/Week1/) | [code](https://github.com/yeony102/NOC2018/tree/master/Week1)
 * Yu-Hao -- [colorful walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJ4dV9TSM)
 * Yue --
-* Zohreh -- [ Playing with Waves] (https://wp.nyu.edu/zohreh/2018/01/30/week-1/)
+* Zohreh -- [ Playing with Waves] (http://wp.nyu.edu/zohreh/2018/01/30/week-1/)
