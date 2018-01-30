@@ -40,7 +40,7 @@
 * Lin --
 * Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
 * Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
-* Simon --
+* Simon -- [Random walks](http://www.simonmarqvard.com/2018/01/30/nature-of-code-week-1-random-walker/)
 * Tong --
 * Yen -- [Self-avoiding walk](https://web.hosting.nyu.edu/nature-of-code/self-avoiding-walk/)
 * Yeonhee -- [Cat tracks](http://www.yeonheelee.com/week-01-random-walk/) | [Full-screen](https://yeony102.github.io/NOC2018/Week1/) | [code](https://github.com/yeony102/NOC2018/tree/master/Week1)
