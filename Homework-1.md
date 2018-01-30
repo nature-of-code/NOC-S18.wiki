@@ -48,7 +48,7 @@
 * Yen -- [Self-avoiding walk](https://web.hosting.nyu.edu/nature-of-code/self-avoiding-walk/)
 * Yeonhee -- [Cat tracks](http://www.yeonheelee.com/week-01-random-walk/) | [Full-screen](https://yeony102.github.io/NOC2018/Week1/) | [code](https://github.com/yeony102/NOC2018/tree/master/Week1)
 * Yu-Hao -- [colorful walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJ4dV9TSM)
-* Yue -- [Mycelium Walker](https://effyfan.wordpress.com/2018/01/28/w1-the-random-walker/)
+* "Effy" Yue -- [Mycelium Walker](https://effyfan.wordpress.com/2018/01/28/w1-the-random-walker/)
 * Zohreh --  [Playing with Waves](https://wp.nyu.edu/zohreh/2018/01/30/week-1/)
 * Kai -- [Fake 3D Ball Of Yarn](https://alpha.editor.p5js.org/full/SJ9b3JRBG)
 * Zahra --[Randomwalk painting](http://alpha.editor.p5js.org/zahrak/sketches/ByCtj1CrG) 
