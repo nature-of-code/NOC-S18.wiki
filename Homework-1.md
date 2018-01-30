@@ -41,7 +41,7 @@
 * Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
 * Simon --
 * Tong --
-* Yen -- 
+* Yen -- [Self-avoiding walk](https://web.hosting.nyu.edu/nature-of-code/self-avoiding-walk/)
 * Yeonhee --
 * Yu-Hao --
 * Yue --
