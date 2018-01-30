@@ -34,7 +34,7 @@
 * Dominick --
 * Alice --
 * Heng -- [Mondrian Walker](http://www.stardusteleven.com/2018/01/29/noc-week-1-random-walker/)
-* James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM)
+* James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM) / [Blog Post](http://www.jhjameshuang.com/blog/nature-of-code/random-walker-self-avoiding/)
 * Jesse --
 * Lin --
 * Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
