@@ -40,7 +40,7 @@
 * Heng -- [Mondrian Walker](http://www.stardusteleven.com/2018/01/29/noc-week-1-random-walker/)
 * James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM) / [Blog Post](http://www.jhjameshuang.com/blog/nature-of-code/random-walker-self-avoiding/)
 * Jesse -- [Lévy Flight Score](https://jessesimpson.tumblr.com/tagged/noc) / [code](http://alpha.editor.p5js.org/jps723/sketches/By7oXKaBG)
-* Lin --
+* Lin -- [Random Growth](https://linzhangcs.github.io/blog/natureofcode/2018/01/10/randomwalker.html)
 * Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
 * Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
 * Simon -- [Random walks](http://www.simonmarqvard.com/2018/01/30/nature-of-code-week-1-random-walker/)
