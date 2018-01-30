@@ -38,7 +38,7 @@
 * Jesse --
 * Lin --
 * Lucas --
-* Sam --
+* Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
 * Simon --
 * Tong --
 * Yen -- 
