@@ -46,3 +46,4 @@
 * Yu-Hao -- [colorful walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJ4dV9TSM)
 * Yue --
 * Zohreh --  [Playing with Waves](https://wp.nyu.edu/zohreh/2018/01/30/week-1/)
+* Kai -- [Fake 3D Ball Of Yarn](https://alpha.editor.p5js.org/full/SJ9b3JRBG)
