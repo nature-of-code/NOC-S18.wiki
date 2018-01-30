@@ -37,7 +37,7 @@
 * James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM)
 * Jesse --
 * Lin --
-* Lucas --
+* Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
 * Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
 * Simon --
 * Tong --
