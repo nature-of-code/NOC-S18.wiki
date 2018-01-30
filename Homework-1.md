@@ -35,7 +35,7 @@
 * Alice --
 * Heng -- [Mondrian Walker](http://www.stardusteleven.com/2018/01/29/noc-week-1-random-walker/)
 * James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM) / [Blog Post](http://www.jhjameshuang.com/blog/nature-of-code/random-walker-self-avoiding/)
-* Jesse -- [Cherry Blossom Score](https://jessesimpson.tumblr.com/tagged/noc) / [code](http://alpha.editor.p5js.org/jps723/sketches/By7oXKaBG)
+* Jesse -- [Lévy Flight Score](https://jessesimpson.tumblr.com/tagged/noc) / [code](http://alpha.editor.p5js.org/jps723/sketches/By7oXKaBG)
 * Lin --
 * Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
 * Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
