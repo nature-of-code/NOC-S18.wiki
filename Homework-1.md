@@ -26,8 +26,11 @@
 * your question here -- your name (optional)
    * an answer will appear here
 * Do I have to use WEBGL for creating a 3D random walker? - Effy
+   * Yes! Though other 3D libraries like [THREE.js](https://threejs.org/) could be used. Will make an example and post here.
 * Is the RNG in p5.js real random or pseudo-randomness? - Heng
+   * Pseudo-random! There are some interesting things you can do b/c of this using `randomSeed()` and `noiseSeed()`. Will make an example and post here.
 * Is there a simple way to clone an instance of a class? - Lucas
+   * No simple way, but I'll show how `JSON.parse(JSON.stringify(obj))` this can maybe work.
 
 ### Post your work
 * Name -- [project name](project url) 
