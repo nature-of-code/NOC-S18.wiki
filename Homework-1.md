@@ -34,21 +34,21 @@
 
 ### Post your work
 * Name -- [project name](project url) 
-* Aidan -- [Image Walkers](https://aidan.netlify.com/posts/nature-of-code/2018.01.28-random-walker/) / [code](http://alpha.editor.p5js.org/AidanNelson/sketches/rkkKJ_pSz)
-* Dominick --[Drunk Perlin Walker](https://patchbae.github.io/Drunk-Perlin-Walker/)
-* Alice -- [Levy Flight](https://alicehgsun.github.io/NOC18/LevyFlight/)
-* Heng -- [Mondrian Walker](http://www.stardusteleven.com/2018/01/29/noc-week-1-random-walker/)
-* James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM) / [Blog Post](http://www.jhjameshuang.com/blog/nature-of-code/random-walker-self-avoiding/)
-* Jesse -- [Lévy Flight Score](https://jessesimpson.tumblr.com/tagged/noc) / [code](http://alpha.editor.p5js.org/jps723/sketches/By7oXKaBG)
-* Lin -- [Random Growth](https://linzhangcs.github.io/blog/natureofcode/2018/01/10/randomwalker.html)
-* Lucas --[Random Yarn](http://chung.work/blog/2018/01/random-yarn/)
-* Sam -- [Random Walkers and Noise](http://www.samuelchasan.com/nature-of-code)
-* Simon -- [Random walks](http://www.simonmarqvard.com/2018/01/30/nature-of-code-week-1-random-walker/)
-* Tong -- [3d walk](http://tornote.com/Nature-Of-Code/noc01-random-walk/)
-* Yen -- [Self-avoiding walk](https://web.hosting.nyu.edu/nature-of-code/self-avoiding-walk/)
-* Yeonhee -- [Cat tracks](http://www.yeonheelee.com/week-01-random-walk/) | [Full-screen](https://yeony102.github.io/NOC2018/Week1/) | [code](https://github.com/yeony102/NOC2018/tree/master/Week1)
-* Yu-Hao -- [colorful walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJ4dV9TSM)
-* "Effy" Yue -- [Mycelium Walker](https://effyfan.wordpress.com/2018/01/28/w1-the-random-walker/)
-* Zohreh --  [Playing with Waves](https://wp.nyu.edu/zohreh/2018/01/30/week-1/)
-* Kai -- [Fake 3D Ball Of Yarn](https://alpha.editor.p5js.org/full/SJ9b3JRBG)
-* Zahra --[Randomwalk painting](http://alpha.editor.p5js.org/zahrak/sketches/ByCtj1CrG) 
+* Yu-Hao --
+* Tong --
+* Sam --
+* Lucas --
+* James --
+* Zahra --
+* Yeonhee --
+* Zohreh --
+* Lin --
+* Jesse --
+* Effy --
+* Aidan --
+* Alice --
+* Dominick --
+* Kai --
+* Heng --
+* Simon --
+* Yen --
