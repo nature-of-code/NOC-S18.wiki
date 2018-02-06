@@ -24,7 +24,7 @@
 * Tong --
 * Sam -- [Playing with vectors](http://www.samuelchasan.com/nature-of-code/2018/2/5/playing-with-vectors)
 * Lucas --
-* James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM)
+* James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM), 
  [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
 * Zahra --
 * Yeonhee --
