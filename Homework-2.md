@@ -34,7 +34,7 @@
 * Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
 * Aidan --
 * Alice --
-* Dominick --
+* Dominick -- [Updrafts](https://patchbae.github.io/Fan-Lines/)
 * Kai --
 * Heng -- [Some Tests](http://www.stardusteleven.com/2018/02/05/noc-week-2-physics-engine/)
 * Simon --
