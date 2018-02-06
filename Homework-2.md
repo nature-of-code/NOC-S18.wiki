@@ -23,7 +23,7 @@
 ### Post your work
 * Name -- [project name](project url) 
 * Yu-Hao --[Click to create crazy walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/Ske88RUUf)
-* Tong --
+* Tong --[Strange Attractor](http://tornote.com/Nature-Of-Code/noc02-force/)
 * Sam -- [Playing with vectors](http://www.samuelchasan.com/nature-of-code/2018/2/5/playing-with-vectors)
 * Lucas -- [Bouncy Balls in a Rotating Box](http://chung.work/blog/2018/02/spinning-box-full-of-bouncy-balls/)
 * James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM), 
