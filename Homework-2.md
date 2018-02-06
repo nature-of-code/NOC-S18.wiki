@@ -31,7 +31,7 @@
 * Zohreh --
 * Lin --
 * Jesse --
-* Effy --
+* Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
 * Aidan --
 * Alice --
 * Dominick --
