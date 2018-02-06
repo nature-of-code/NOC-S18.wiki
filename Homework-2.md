@@ -37,5 +37,5 @@
 * Dominick -- [Updrafts](https://patchbae.github.io/Fan-Lines/)
 * Kai --
 * Heng -- [Some Tests](http://www.stardusteleven.com/2018/02/05/noc-week-2-physics-engine/)
-* Simon --
+* Simon -- [Forces](https://simonmarqvard.github.io/NOCweek2/)
 * Yen --
