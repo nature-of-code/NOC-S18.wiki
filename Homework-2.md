@@ -39,4 +39,4 @@
 * Kai --
 * Heng -- [Some Tests](http://www.stardusteleven.com/2018/02/05/noc-week-2-physics-engine/)
 * Simon -- [Forces](https://simonmarqvard.github.io/NOCweek2/)
-* Yen --
+* Yen --[helium-filled balloon floating](https://web.hosting.nyu.edu/nature-of-code/helium-filled-balloon-floating/)
