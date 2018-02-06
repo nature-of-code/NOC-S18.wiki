@@ -31,7 +31,7 @@
 * Yeonhee -- [Elastic Forces & Frictions](https://github.com/yeony102/noc2018/tree/master/Week02)
 * Zohreh -- [Waterfall](https://wp.nyu.edu/zohreh/2018/02/06/week-2-3/)
 * Lin --
-* Jesse --
+* Jesse --[perlinAttractors](http://alpha.editor.p5js.org/jps723/sketches/B1aYJ088z)
 * Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
 * Aidan -- [Force Vectors](https://www.aidanjnelson.com/posts/nature-of-code/2018.02.05-forces-and-vectors/)
 * Alice --
