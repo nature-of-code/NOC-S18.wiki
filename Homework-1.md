@@ -31,7 +31,8 @@
    * Pseudo-random! There are some interesting things you can do b/c of this using `randomSeed()` and `noiseSeed()`. Will make an example and post here.
 * Is there a simple way to clone an instance of a class? - Lucas
    * No simple way, but I'll show how `JSON.parse(JSON.stringify(obj))` this can maybe work.
-*acceleration.mult(0);
+* A short description about these syntaxes 
+acceleration.mult(0);
  gravity.mult(n.mass);
  The logical of set a default number like 1 to Normal friction -Zohreh
 
