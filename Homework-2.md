@@ -17,6 +17,7 @@
 * your question here -- your name (optional)
    * an answer will appear here
 * Going through [this example](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/blob/master/chp01_vectors/NOC_1_11_motion101_acceleration_array/mover.js ) I don't understand the purpose behind using p5.Vector in the update function rather than a createVector function. What are the functional differences between the two methods? Is one a local and the other a global variable? Or does one variable last perpetually, while the other is a momentary instance? -- Sam 
+* Can we talk a little about elastic collisions? A ball/particle colliding with an immoveable object is pretty simple, but when there's mass and velocity involved, the math gets a little intense and then translating that math into code is getting difficult. -- Lucas
 
 ### Post your work
 * Name -- [project name](project url) 
