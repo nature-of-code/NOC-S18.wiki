@@ -21,7 +21,7 @@
 
 ### Post your work
 * Name -- [project name](project url) 
-* Yu-Hao --
+* Yu-Hao --[Click to create crazy walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/Ske88RUUf)
 * Tong --
 * Sam -- [Playing with vectors](http://www.samuelchasan.com/nature-of-code/2018/2/5/playing-with-vectors)
 * Lucas -- [Bouncy Balls in a Rotating Box](http://chung.work/blog/2018/02/spinning-box-full-of-bouncy-balls/)
