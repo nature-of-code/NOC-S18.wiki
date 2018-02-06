@@ -23,7 +23,7 @@
 * Yu-Hao --
 * Tong --
 * Sam -- [Playing with vectors](http://www.samuelchasan.com/nature-of-code/2018/2/5/playing-with-vectors)
-* Lucas -- [Bouncy Balls in a Rotating Box] (http://chung.work/blog/2018/02/spinning-box-full-of-bouncy-balls/)
+* Lucas -- [Bouncy Balls in a Rotating Box](http://chung.work/blog/2018/02/spinning-box-full-of-bouncy-balls/)
 * James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM), 
  [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
 * Zahra --
