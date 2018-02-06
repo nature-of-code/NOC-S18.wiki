@@ -19,6 +19,10 @@
 * Going through [this example](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/blob/master/chp01_vectors/NOC_1_11_motion101_acceleration_array/mover.js ) I don't understand the purpose behind using p5.Vector in the update function rather than a createVector function. What are the functional differences between the two methods? Is one a local and the other a global variable? Or does one variable last perpetually, while the other is a momentary instance? -- Sam 
 * Can we talk a little about elastic collisions? A ball/particle colliding with an immoveable object is pretty simple, but when there's mass and velocity involved, the math gets a little intense and then translating that math into code is getting difficult. -- Lucas
 * I followed along with [this example](https://github.com/CodingTrain/Rainbow-Code/tree/master/CodingChallenges/CC_59_Steering_Text_Paths) in which acceleration is reset & re-calculated each frame.  I am trying to adapt the fleeing function to model wind blowing sand away, in which it takes time for wind to overcome each grain's friction and only then do they accelerate.  I am having trouble understanding how to have a force increase over time (so that it can overcome friction).  I am generally a bit confused about how we understand time as defined by frame rate.... 
+* A short description about these syntaxes: 
+acceleration.mult(0);
+ gravity.mult(n.mass);
+ Also what is the general strategy for using a default number in formula? like 1 to Normal force -Zohreh
 
 ### Post your work
 * Name -- [project name](project url) 
