@@ -32,7 +32,7 @@
 * Lin --
 * Jesse --
 * Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
-* Aidan --
+* Aidan -- [Force Vectors](https://www.aidanjnelson.com/posts/nature-of-code/2018.02.05-forces-and-vectors/)
 * Alice --
 * Dominick -- [Updrafts](https://patchbae.github.io/Fan-Lines/)
 * Kai --
