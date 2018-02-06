@@ -28,7 +28,7 @@
 * James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM), 
  [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
 * Zahra --
-* Yeonhee --
+* Yeonhee -- [Elastic Forces & Frictions](https://github.com/yeony102/noc2018/tree/master/Week02)
 * Zohreh -- [Waterfall](https://wp.nyu.edu/zohreh/2018/02/06/week-2-3/)
 * Lin --
 * Jesse --
