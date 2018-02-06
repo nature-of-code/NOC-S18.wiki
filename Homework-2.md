@@ -29,7 +29,7 @@
  [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
 * Zahra --
 * Yeonhee --
-* Zohreh -- [Waterfall] (https://wp.nyu.edu/zohreh/2018/02/06/week-2-3/)
+* Zohreh -- [Waterfall]
 * Lin --
 * Jesse --
 * Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
