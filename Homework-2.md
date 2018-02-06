@@ -16,8 +16,7 @@
 ### Questions
 * your question here -- your name (optional)
    * an answer will appear here
-* Going through [this example](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/blob/master/chp01_vectors/NOC_1_11_motion101_acceleration_array/mover.js ) I don't understand the purpose behind using p5.Vector in the update function rather than a createVector function. What are the functional differences between the two methods? Is one a local and the other a global variable? Or does one variable last perpetually, while the other is a momentary instance? -- Sam
- 
+* Going through [this example](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/blob/master/chp01_vectors/NOC_1_11_motion101_acceleration_array/mover.js ) I don't understand the purpose behind using p5.Vector in the update function rather than a createVector function. What are the functional differences between the two methods? Is one a local and the other a global variable? Or does one variable last perpetually, while the other is a momentary instance? -- Sam 
 
 ### Post your work
 * Name -- [project name](project url) 
@@ -25,7 +24,8 @@
 * Tong --
 * Sam -- [Playing with vectors](http://www.samuelchasan.com/nature-of-code/2018/2/5/playing-with-vectors)
 * Lucas --
-* James --
+* James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM)
+ [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
 * Zahra --
 * Yeonhee --
 * Zohreh --
