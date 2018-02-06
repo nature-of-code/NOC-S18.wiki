@@ -32,7 +32,7 @@ acceleration.mult(0);
 * Lucas -- [Bouncy Balls in a Rotating Box](http://chung.work/blog/2018/02/spinning-box-full-of-bouncy-balls/)
 * James -- [Attract&Repel](https://alpha.editor.p5js.org/pondjames007/sketches/SyOOAVILM), 
  [Blog Post](http://www.jhjameshuang.com/blog/noc/attract-repel/)
-* Zahra --
+* Zahra --[blog post, vectors](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Yeonhee -- [Elastic Forces & Frictions](https://github.com/yeony102/noc2018/tree/master/Week02)
 * Zohreh -- [Waterfall](https://wp.nyu.edu/zohreh/2018/02/06/week-2-3/)
 * Lin -- [Attractors](https://linzhangcs.github.io/blog/natureofcode/2018/02/05/attractor.html)
