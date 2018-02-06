@@ -46,7 +46,7 @@
 * Simon -- [Random walks](http://www.simonmarqvard.com/2018/01/30/nature-of-code-week-1-random-walker/)
 * Tong -- [3d walk](http://tornote.com/Nature-Of-Code/noc01-random-walk/)
 * Yen -- [Self-avoiding walk](https://web.hosting.nyu.edu/nature-of-code/self-avoiding-walk/)
-* Yeonhee -- [Cat tracks](http://www.yeonheelee.com/week-01-random-walk/) | [Full-screen](https://yeony102.github.io/NOC2018/Week1/) | [code](https://github.com/yeony102/NOC2018/tree/master/Week1)
+* Yeonhee -- [Cat tracks](https://github.com/yeony102/noc2018/tree/master/Week01) 
 * Yu-Hao -- [colorful walkers](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJ4dV9TSM)
 * "Effy" Yue -- [Mycelium Walker](https://effyfan.wordpress.com/2018/01/28/w1-the-random-walker/)
 * Zohreh --  [Playing with Waves](https://wp.nyu.edu/zohreh/2018/01/30/week-1/)
