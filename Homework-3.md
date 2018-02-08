@@ -1,5 +1,9 @@
 For all of the ideas below, consider making a GIF "loop" of your sketch. In other words, render out a number of frames where the last frame matches the first. Using `sin()` / `cos()` with a range between `0` and some multiple of `PI` is a particularly effective way of doing this. [Golan Levin's loop templates](https://github.com/golanlevin/LoopTemplates) will help. Here's a simplified [p5.js loop template in the web editor](http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz).
 
+![Looping GiF](https://github.com/golanlevin/LoopTemplates/raw/master/nickname_processing_loop.gif)
+
+For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/).
+
 ## Assignment: Choose one or create your own.
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://alpha.editor.p5js.org/natureofcode/sketches/Sk2k_J5IM).
 * Experiment with [polar rose patterns](http://en.wikipedia.org/wiki/Rose_%28mathematics%29), [video tutorial](https://www.youtube.com/watch?v=f5QBExMNB1I), [code](https://github.com/CodingTrain/Rainbow-Code/tree/master/CodingChallenges/CC_55_Roses_p5)
