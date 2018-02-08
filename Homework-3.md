@@ -12,7 +12,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Simulate the spaceship in the game Asteroids.   In case you aren't familiar with Asteroids, here is a brief description. A spaceship (represented as a triangle) floats in two dimensional space.   The left arrow keys turns the spaceship counter-clockwise, the right clock-wise.  The space bar applies a “thrust“ force in the direction the spaceship is pointing. [example solution](https://github.com/CodingTrain/Rainbow-Code/blob/master/CodingChallenges/CC_46_Asteroids/ship.js).
 * String together a series of pendulums so that the endpoint of one is the origin point of another.
 * Use trigonometry to model a box sliding down an incline with friction.  Note that the magnitude of the friction force is equal to the normal force. 
-* Using the Spring example as a basis, create a system of multiple bobs and spring connections.  How would you have a Bob connected to a Bob with no fixed anchor? ([Sample Answer 1](http://alpha.editor.p5js.org/natureofcode/sketches/ryzhT15UG), [Sample Answer 2](http://alpha.editor.p5js.org/natureofcode/sketches/rk80Rk9IG)
+* Using the Spring example as a basis, create a system of multiple bobs and spring connections.  How would you have a Bob connected to a Bob with no fixed anchor? ([Sample Answer 1](http://alpha.editor.p5js.org/natureofcode/sketches/ryzhT15UG), [Sample Answer 2](http://alpha.editor.p5js.org/natureofcode/sketches/rk80Rk9IG))
 * Apply other forces (liquid drag, wind) to the spring or pendulum simulations.
 * Research and implement a simulation of [Torque](http://en.wikipedia.org/wiki/Torque).
 
