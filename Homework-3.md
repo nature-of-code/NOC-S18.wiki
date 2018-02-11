@@ -15,6 +15,8 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Using the Spring example as a basis, create a system of multiple bobs and spring connections.  How would you have a Bob connected to a Bob with no fixed anchor? ([Sample Answer 1](http://alpha.editor.p5js.org/natureofcode/sketches/ryzhT15UG), [Sample Answer 2](http://alpha.editor.p5js.org/natureofcode/sketches/rk80Rk9IG))
 * Apply other forces (liquid drag, wind) to the spring or pendulum simulations.
 * Research and implement a simulation of [Torque](http://en.wikipedia.org/wiki/Torque).
+* Visualize a double pendulum! [video tutorial](https://youtu.be/uWzPe_S-RVE), [p5.js code],
+ [demo](http://thecodingtrain.com/CodingChallenges/CC_93_DoublePendulum_p5.js/), (https://github.com/CodingTrain/Rainbow-Code/tree/master/CodingChallenges/CC_93_DoublePendulum_p5.js)
 
 ### Oscillation in other mediums
 * Oscillating colors? sizes? number of elements on the screen?
