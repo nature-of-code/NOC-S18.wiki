@@ -45,12 +45,12 @@
 
 ## Chapter 4: Particle Systems
 * [4.1: A single particle](http://alpha.editor.p5js.org/natureofcode/sketches/B1GoIg-ug)
-* [4.2: ArrayList of particles with Iterator](http://alpha.editor.p5js.org/natureofcode/sketches/B1tgPxW_e)
-* [4.3: Simple Single Particle System](http://alpha.editor.p5js.org/natureofcode/sketches/B1YOPxbdl)
+* [4.2: Array of particles with for...of loop](http://alpha.editor.p5js.org/natureofcode/sketches/B1tgPxW_e)
+* [4.3: Single particle system](http://alpha.editor.p5js.org/natureofcode/sketches/B1YOPxbdl)
 * [4.4: System of systems](http://alpha.editor.p5js.org/natureofcode/sketches/BJYldlbOg)
 * [4.5: Particle system inheritance and polymorphism](http://alpha.editor.p5js.org/natureofcode/sketches/rkJJFxbOe)
 * [4.6: Particle system with forces](http://alpha.editor.p5js.org/natureofcode/sketches/rkrHFebul)
-* [4.7: ParticleSystem with repeller](http://alpha.editor.p5js.org/natureofcode/sketches/rkVTFxZ_e)
+* [4.7: Particle system with repeller](http://alpha.editor.p5js.org/natureofcode/sketches/rkVTFxZ_e)
 
 ## Chapter 5: Physics Libraries
 * [5.1: A comfortable and cozy Processing sketch that needs a little Box2D](http://alpha.editor.p5js.org/natureofcode/sketches/B1JeAxZug)
