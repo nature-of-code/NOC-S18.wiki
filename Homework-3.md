@@ -34,7 +34,8 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * your question here -- your name (optional)
    * an answer will appear here
 
-* I noticed some strange behavior in the [perfect loop gif template (http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz) and was wondering if anyone else experienced this / can replicate it. If I comment out the bit of code at the bottom that was responsible for the visual feedback (i.e. the red text in the top left that indicates the percentage), the export no longer starts from the first frame.  - Dominick 
+* I noticed some strange behavior in the [perfect loop gif template]
+ (http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz) and was wondering if anyone else experienced this / can replicate it. If I comment out the bit of code at the bottom that was responsible for the visual feedback (i.e. the red text in the top left that indicates the percentage), the export no longer starts from the first frame.  - Dominick 
 
 
 ### Post your work
