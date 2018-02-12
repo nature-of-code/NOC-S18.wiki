@@ -1,4 +1,4 @@
-For all of the ideas below, consider making a GIF "loop" of your sketch. In other words, render out a number of frames where the last frame matches the first. Using `sin()` / `cos()` with a range between `0` and some multiple of `PI` is a particularly effective way of doing this. [Golan Levin's loop templates](https://github.com/golanlevin/LoopTemplates) will help. Here's a simplified [p5.js loop template in the web editor](http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz).
+For all of the ideas below, consider making a GIF "loop" of your sketch. In other words, render out a number of frames where the last frame matches the first. Using `sin()` / `cos()` with a range between `0` and some multiple of `PI` is a particularly effective way of doing this. [Golan Levin's loop templates (https://github.com/golanlevin/LoopTemplates) will help. Here's a simplified [p5.js loop template in the web editor](http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz).
 
 ![Looping GiF](https://github.com/golanlevin/LoopTemplates/raw/master/nickname_processing_loop.gif)
 
@@ -34,7 +34,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * your question here -- your name (optional)
    * an answer will appear here
 
-* I noticed some strange behavior in the [perfect loop gif template(http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz) and was wondering if anyone else experienced this / can replicate it. If I comment out the bit of code at the bottom that was responsible for the visual feedback (i.e. the red text in the top left that indicates the percentage), the export no longer starts from the first frame.  - Dominick 
+* I noticed some strange behavior in the [perfect loop gif template (http://alpha.editor.p5js.org/natureofcode/sketches/rkX-iLDUz) and was wondering if anyone else experienced this / can replicate it. If I comment out the bit of code at the bottom that was responsible for the visual feedback (i.e. the red text in the top left that indicates the percentage), the export no longer starts from the first frame.  - Dominick 
 
 
 ### Post your work
