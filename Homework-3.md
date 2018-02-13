@@ -42,7 +42,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Sam -- [Peackock Blessing 1](http://alpha.editor.p5js.org/samchasan/sketches/Skzw1Q08G) / [2](http://alpha.editor.p5js.org/samchasan/sketches/SJ7FzM0Uf)
 * Yu-Hao --
 * Tong -- [doublePendulum](https://youtu.be/eM41YbOIWYg)
-* Lucas -- 
+* Lucas -- [Gravitational Pull](http://alpha.editor.p5js.org/full/HkdBwFePG)
 * James -- [Cannon](http://www.jhjameshuang.com/blog/noc/week3-cannon-simulation/)
 * Zahra --[Oscillating circles](http://alpha.editor.p5js.org/zahrak/sketches/S1D5eOevz)
 * Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
