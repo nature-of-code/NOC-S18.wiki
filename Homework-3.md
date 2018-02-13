@@ -44,7 +44,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Tong --
 * Lucas -- 
 * James -- [Cannon](http://www.jhjameshuang.com/blog/noc/week3-cannon-simulation/)
-* Zahra --
+* Zahra --[Oscillating circles](http://alpha.editor.p5js.org/zahrak/sketches/S1D5eOevz)
 * Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
 * Zohreh -- 
 * Lin --  [Chequered Waves](https://linzhangcs.github.io/blog/natureofcode/2018/02/11/beesbombs.html)
