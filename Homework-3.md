@@ -16,7 +16,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Apply other forces (liquid drag, wind) to the spring or pendulum simulations.
 * Research and implement a simulation of [Torque](http://en.wikipedia.org/wiki/Torque).
 * Visualize a double pendulum! [video tutorial](https://youtu.be/uWzPe_S-RVE), [p5.js code],
- [demo](http://thecodingtrain.com/CodingChallenges/CC_93_DoublePendulum_p5.js/), (https://github.com/CodingTrain/Rainbow-Code/tree/master/CodingChallenges/CC_93_DoublePendulum_p5.js)
+ [demo](http://thecodingtrain.com/CodingChallenges/CC_93_DoublePendulum_p5.js/), [code](https://github.com/CodingTrain/Rainbow-Code/tree/master/CodingChallenges/CC_93_DoublePendulum_p5.js)
 
 ### Oscillation in other mediums
 * Oscillating colors? sizes? number of elements on the screen?
