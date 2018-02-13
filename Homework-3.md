@@ -39,4 +39,4 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 
 ### Post your work
 * Name -- [project name](project url) 
-* Sam -- [Peackock Blessing 1] / (http://alpha.editor.p5js.org/samchasan/sketches/Skzw1Q08G)[2](http://alpha.editor.p5js.org/samchasan/sketches/SJ7FzM0Uf)
+* Sam -- [Peackock Blessing 1](http://alpha.editor.p5js.org/samchasan/sketches/Skzw1Q08G) / [2](http://alpha.editor.p5js.org/samchasan/sketches/SJ7FzM0Uf)
