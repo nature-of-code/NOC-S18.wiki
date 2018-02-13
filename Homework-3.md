@@ -43,7 +43,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Yu-Hao --
 * Tong --
 * Lucas -- 
-* James -- 
+* James -- [Cannon](http://www.jhjameshuang.com/blog/noc/week3-cannon-simulation/)
 * Zahra --
 * Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
 * Zohreh -- 
