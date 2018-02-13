@@ -48,7 +48,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
 * Zohreh -- 
 * Lin -- 
-* Jesse --
+* Jesse -- [Double Pendulum Sine Wave](http://alpha.editor.p5js.org/jps723/sketches/Hk7zGGgwz)
 * Effy -- 
 * Aidan -- [Pendulum Traces](https://www.aidanjnelson.com/posts/nature-of-code/oscillating-motion/)
 * Alice -- [Rose(Rhodonea Curve) Chart](https://alicehgsun.github.io/NOC18/week3/)
