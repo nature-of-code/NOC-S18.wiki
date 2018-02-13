@@ -52,7 +52,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Effy -- [Spinning Whistle](https://effyfan.com/2018/02/13/w3-oscillation/)
 * Aidan -- [Pendulum Traces](https://www.aidanjnelson.com/posts/nature-of-code/oscillating-motion/)
 * Alice -- [Rose(Rhodonea Curve) Chart](https://alicehgsun.github.io/NOC18/week3/)
-* Dominick -- 
+* Dominick -- [Harmonic Emotion](https://patchbae.github.io/Harmonic-Emotion/)
 * Kai --
 * Heng -- [Slope Friction](https://alpha.editor.p5js.org/Normandanny/sketches/rJs_cnyDz)
 * Simon -- [Failed Blobby](https://github.com/simonmarqvard/natureofcodeweek3)
