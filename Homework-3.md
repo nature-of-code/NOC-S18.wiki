@@ -50,7 +50,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Lin -- 
 * Jesse --
 * Effy -- 
-* Aidan -- 
+* Aidan -- [Pendulum Traces](https://www.aidanjnelson.com/posts/nature-of-code/oscillating-motion/)
 * Alice --
 * Dominick -- 
 * Kai --
