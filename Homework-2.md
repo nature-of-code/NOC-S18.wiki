@@ -39,7 +39,7 @@ acceleration.mult(0);
 * Jesse --[perlinAttractors](http://alpha.editor.p5js.org/jps723/sketches/B1aYJ088z)
 * Effy -- [Blog Post](https://effyfan.wordpress.com/2018/02/04/w2-vector-and-force/), [Balloon with Noisy Wind](https://alpha.editor.p5js.org/effyfan/sketches/HyxrIRNLM)
 * Aidan -- [Force Vectors](https://www.aidanjnelson.com/posts/nature-of-code/2018.02.05-forces-and-vectors/)
-* Alice --
+* Alice -- [Attraction/Repulsion](http://www.alicehgsun.xyz/nature-of-code/attraction-repulsion/)
 * Dominick -- [Updrafts](https://patchbae.github.io/Fan-Lines/)
 * Kai --
 * Heng -- [Some Tests](http://www.stardusteleven.com/2018/02/05/noc-week-2-physics-engine/)
