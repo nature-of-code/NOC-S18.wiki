@@ -56,4 +56,4 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Kai --
 * Heng -- [Slope Friction](https://alpha.editor.p5js.org/Normandanny/sketches/rJs_cnyDz)
 * Simon -- 
-* Yen --
+* Yen -- [Double Pendulum](https://web.hosting.nyu.edu/nature-of-code/cursive-script-and-double-pendulum/)
