@@ -40,3 +40,20 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 ### Post your work
 * Name -- [project name](project url) 
 * Sam -- [Peackock Blessing 1](http://alpha.editor.p5js.org/samchasan/sketches/Skzw1Q08G) / [2](http://alpha.editor.p5js.org/samchasan/sketches/SJ7FzM0Uf)
+* Yu-Hao --
+* Tong --
+* Lucas -- 
+* James -- 
+* Zahra --
+* Yeonhee -- 
+* Zohreh -- 
+* Lin -- 
+* Jesse --
+* Effy -- 
+* Aidan -- 
+* Alice --
+* Dominick -- 
+* Kai --
+* Heng -- 
+* Simon -- 
+* Yen --
