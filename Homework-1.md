@@ -36,7 +36,7 @@
 * Name -- [project name](project url) 
 * Aidan -- [Image Walkers](https://aidan.netlify.com/posts/nature-of-code/2018.01.28-random-walker/) / [code](http://alpha.editor.p5js.org/AidanNelson/sketches/rkkKJ_pSz)
 * Dominick --[Drunk Perlin Walker](https://patchbae.github.io/Drunk-Perlin-Walker/)
-* Alice -- [Levy Flight](https://alicehgsun.github.io/NOC18/LevyFlight/)
+* Alice -- [Levy Flight](https://alicehgsun.github.io/NOC18/week1/)
 * Heng -- [Mondrian Walker](http://www.stardusteleven.com/2018/01/29/noc-week-1-random-walker/)
 * James -- [RandomWalker-SelfAvoiding](http://alpha.editor.p5js.org/pondjames007/sketches/r1ujoxtrM) / [Blog Post](http://www.jhjameshuang.com/blog/nature-of-code/random-walker-self-avoiding/)
 * Jesse -- [Lévy Flight Score](https://jessesimpson.tumblr.com/tagged/noc) / [code](http://alpha.editor.p5js.org/jps723/sketches/By7oXKaBG)
