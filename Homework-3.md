@@ -51,7 +51,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Jesse --
 * Effy -- 
 * Aidan -- [Pendulum Traces](https://www.aidanjnelson.com/posts/nature-of-code/oscillating-motion/)
-* Alice --
+* Alice -- [Rose(Rhodonea Curve) Chart](http://www.alicehgsun.xyz/nature-of-code/rhodonea-curve-chart/)
 * Dominick -- 
 * Kai --
 * Heng -- [Slope Friction](https://alpha.editor.p5js.org/Normandanny/sketches/rJs_cnyDz)
