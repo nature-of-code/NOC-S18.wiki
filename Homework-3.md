@@ -54,6 +54,6 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Alice --
 * Dominick -- 
 * Kai --
-* Heng -- 
+* Heng -- [Slope Friction](https://alpha.editor.p5js.org/Normandanny/sketches/rJs_cnyDz)
 * Simon -- 
 * Yen --
