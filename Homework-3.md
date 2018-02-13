@@ -47,7 +47,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Zahra --
 * Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
 * Zohreh -- 
-* Lin -- 
+* Lin --  [Chequered Waves](https://linzhangcs.github.io/blog/natureofcode/2018/02/11/beesbombs.html)
 * Jesse -- [Double Pendulum Sine Wave](http://alpha.editor.p5js.org/jps723/sketches/Hk7zGGgwz)
 * Effy -- 
 * Aidan -- [Pendulum Traces](https://www.aidanjnelson.com/posts/nature-of-code/oscillating-motion/)
