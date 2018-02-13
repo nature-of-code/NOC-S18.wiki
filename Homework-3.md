@@ -45,7 +45,7 @@ For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/)
 * Lucas -- 
 * James -- 
 * Zahra --
-* Yeonhee -- 
+* Yeonhee -- [Roses](https://github.com/yeony102/noc2018/tree/master/Week03)
 * Zohreh -- 
 * Lin -- 
 * Jesse --
