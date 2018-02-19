@@ -15,6 +15,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 ### Questions
 * your question here -- your name (optional)
    * an answer will appear here
+* When comparing numbers from a CSV file, I ran into an issue where >< operators were comparing values as strings rather than numbers (and giving wrong answers).  I used parsefloat() to ensure the numbers were compared as numbers, but why does this happen?  -- Aidan
 
 ### Post your work
 * Name -- [project name](project url) 
