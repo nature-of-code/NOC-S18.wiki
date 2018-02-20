@@ -21,7 +21,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Name -- [project name](project url) 
 * Yu-Hao --[Shattering and Fleeing words](http://www.yuhaoko.com/2018/02/20/w4_particles/)
 * Tong -- 
-* Lucas -- 
+* Lucas -- [Orbital Slingshot](http://chung.work/blog/2018/02/orbital-slingshot-game/)
 * James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
 * Zahra --
 * Yeonhee -- [T-1000](https://yeony102.github.io/noc2018/Week04/)
