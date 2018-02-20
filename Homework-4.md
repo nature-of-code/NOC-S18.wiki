@@ -24,7 +24,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Lucas -- 
 * James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
 * Zahra --
-* Yeonhee -- [Square Sand](http://alpha.editor.p5js.org/yeony102/sketches/BJo0Q4tDG)
+* Yeonhee -- [Square Sand](https://yeony102.github.io/noc2018/Week04/)
 * Zohreh -- 
 * Lin -- 
 * Jesse -- [Tile System](https://github.com/jps723/tileSystem)
