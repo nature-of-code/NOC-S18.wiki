@@ -29,7 +29,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Lin -- 
 * Jesse -- 
 * Effy -- 
-* Aidan -- 
+* Aidan -- [Bunny Point Cloud Particles](https://www.aidanjnelson.com/posts/nature-of-code/point-cloud-particle-system/)
 * Alice -- 
 * Dominick -- 
 * Kai --
