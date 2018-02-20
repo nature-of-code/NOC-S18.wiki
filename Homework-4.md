@@ -34,6 +34,6 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Dominick -- [Smoke](https://patchbae.github.io/Smoke/)
 * Kai --
 * Heng -- 
-* Simon -- [Particlesystems](https://simonmarqvard.github.io/natureofcodeweek4.1/)[wall shattering recreation](https://simonmarqvard.github.io/natureofcodeweek4.2/)
+* Simon -- [Particlesystems]https://github.com/simonmarqvard/natureofcodeweek4.1 [wall shattering recreation](https://github.com/simonmarqvard/natureofcodeweek4.2)
 * Yen -- [Fire particle](http://alpha.editor.p5js.org/Yen168/sketches/rJ6yANtPG)
 * Sam -- [Drawing with Springs + more](https://www.samuelchasan.com/nature-of-code/2018/2/19/attractors-springs)
