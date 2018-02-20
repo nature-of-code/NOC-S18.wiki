@@ -19,7 +19,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 
 ### Post your work
 * Name -- [project name](project url) 
-* Yu-Hao --
+* Yu-Hao --[Shattering and Fleeing words](http://www.yuhaoko.com/2018/02/20/w4_particles/)
 * Tong -- 
 * Lucas -- 
 * James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
