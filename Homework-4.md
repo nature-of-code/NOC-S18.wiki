@@ -28,7 +28,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Zohreh -- 
 * Lin -- 
 * Jesse -- 
-* Effy -- [Balloon System](http://alpha.editor.p5js.org/effyfan/sketches/Bk33Ypdvz)
+* Effy -- [Balloon System](https://effyfan.com/2017/07/01/w4-partical-systems/)
 * Aidan -- [Bunny Point Cloud Particles](https://www.aidanjnelson.com/posts/nature-of-code/point-cloud-particle-system/)
 * Alice -- 
 * Dominick -- [Smoke](https://patchbae.github.io/Smoke/)
