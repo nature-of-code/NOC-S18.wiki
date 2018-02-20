@@ -20,7 +20,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 ### Post your work
 * Name -- [project name](project url) 
 * Yu-Hao --[Shattering and Fleeing words](http://www.yuhaoko.com/2018/02/20/w4_particles/)
-* Tong -- 
+* Tong -- [particleSystem](http://tornote.com/Nature-Of-Code/noc04-particleSystems/)
 * Lucas -- [Orbital Slingshot](http://chung.work/blog/2018/02/orbital-slingshot-game/)
 * James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
 * Zahra --[Array of Images](http://alpha.editor.p5js.org/zahrak/sketches/rJLXrhKPM),[Waterfall effect](http://alpha.editor.p5js.org/zahrak/sketches/B1FV3hKDf)
