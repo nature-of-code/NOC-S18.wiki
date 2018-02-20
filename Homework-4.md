@@ -25,7 +25,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
 * Zahra --
 * Yeonhee -- [T-1000](https://yeony102.github.io/noc2018/Week04/)
-* Zohreh -- 
+* Zohreh --  [Birds' Flight](https://wp.nyu.edu/zohreh/2018/02/20/week-4-6/)
 * Lin -- 
 * Jesse -- [Tile System](https://github.com/jps723/tileSystem)
 * Effy -- [Balloon System](https://effyfan.com/2017/07/01/w4-partical-systems/)
