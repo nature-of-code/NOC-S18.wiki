@@ -35,5 +35,5 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Kai --
 * Heng -- 
 * Simon -- 
-* Yen -- 
+* Yen -- [Fire particle](http://alpha.editor.p5js.org/Yen168/sketches/rJ6yANtPG)
 * Sam -- [Drawing with Springs + more](https://www.samuelchasan.com/nature-of-code/2018/2/19/attractors-springs)
