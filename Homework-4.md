@@ -22,7 +22,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Yu-Hao --
 * Tong -- 
 * Lucas -- 
-* James -- 
+* James -- [Olympic Ring](http://www.jhjameshuang.com/blog/noc/week4/)
 * Zahra --
 * Yeonhee -- 
 * Zohreh -- 
