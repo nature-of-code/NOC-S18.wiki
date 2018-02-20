@@ -26,7 +26,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Zahra --
 * Yeonhee -- [T-1000](https://yeony102.github.io/noc2018/Week04/)
 * Zohreh --  [Birds' Flight](https://wp.nyu.edu/zohreh/2018/02/20/week-4-6/)
-* Lin -- 
+* Lin --  [Attractor System](https://linzhangcs.github.io/system/)
 * Jesse -- [Tile System](https://github.com/jps723/tileSystem)
 * Effy -- [Balloon System](https://effyfan.com/2017/07/01/w4-partical-systems/)
 * Aidan -- [Bunny Point Cloud Particles](https://www.aidanjnelson.com/posts/nature-of-code/point-cloud-particle-system/)
