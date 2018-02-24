@@ -1,8 +1,8 @@
-### Due March 7th
+### Due March 6th
 
-Now is the time to take the concepts and apply them to a project idea. The project can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It can simply be a visual experiment or a piece of a larger project you are building for another context (thesis, another class, etc.). You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
+Now is the time to take the concepts and apply them to a project idea. This "mid-semester project" can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It does not need to be a "fully realized thing" -- rather, it can simply be a visual experiment or a piece of a larger project you are building for another context (thesis, another class, etc.). You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
 
-Here are some ideas for projects if you are feeling stuck:
+Here are some ideas for projects / technical exercises if you are feeling stuck:
 
 * Extend one or more of the examples into 3D.
 * Design a simulation of a single creature (that you imagine living in a larger eco-system).
