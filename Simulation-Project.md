@@ -13,3 +13,23 @@ Here are some ideas for projects if you are feeling stuck:
 * Build a creature with countless steering behaviors. Think about ways to vary the weights for these behaviors so that you can dial them up and down, mixing and matching on the fly. How are creatures' initial weights set?  What rules drive how the weights change over time?
 * Complex systems can be nested. Can you design a single creature out of a flock of boids?  And can you then make a flock of those creatures?
 
+### Post your work
+* Name -- [project name](project url) 
+* Yen --
+* James --
+* Kai --
+* Lucas --
+* Alice --
+* Dominick --
+* Lin --
+* Yu-Hao --
+* Zohreh --
+* Aidan --
+* Effy --
+* Yeonhee --
+* Tong --
+* Zahra --
+* Simon --
+* Jesse --
+* Sam --
+* Heng --
