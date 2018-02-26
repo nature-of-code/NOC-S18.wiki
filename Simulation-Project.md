@@ -6,13 +6,13 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 
 * Extend one or more of the examples into 3D.
 * Design a simulation of a single creature (that you imagine living in a larger eco-system).
-* Develop a non keyboard/mouse way of interacting with an environments' forces (i.e. video tracking, sensors, etc.)
+* Develop a non keyboard/mouse way of interacting with an environment's forces (i.e. video tracking, sensors, etc.)
 * Use physics simulation to fabricate something -- a print, a sculpture, etc.
-* Create a simulation of Braitenberg's vehicles.
-* Implement seeking a moving target, often referred to as “pursuit.“  In this case, your desired velocity won't point towards the object's current location, rather its “future“ location as extrapolated based on its current velocity.
-* Create a flow field based on image/pixel data.
-* Create a flocking simulation where all of the parameters (separation weight, cohesion weight, alignment weight, maximum force, maximum speed) change over time. They could be controlled by Perlin noise or by user interaction.
-* Build a creature with countless steering behaviors. Think about ways to vary the weights for these behaviors so that you can dial them up and down, mixing and matching on the fly. How are creatures' initial weights set?  What rules drive how the weights change over time?
+* Create a simulation of [Braitenberg vehicles](https://en.wikipedia.org/wiki/Braitenberg_vehicle).
+* Implement seeking a moving target, often referred to as “pursuit.“ In this case, your desired velocity won't point towards the object's current location, rather its “future“ location as extrapolated based on current velocity.
+* Create a flow field using on image/pixel data.
+* Create a flocking simulation where all of the parameters (separation weight, cohesion weight, alignment weight, maximum force, maximum speed) change over time. Two ideas are using Perlin noise or user interaction.
+* Build a creature with countless steering behaviors. Think about ways to vary the weights for these behaviors so that you can dial them up and down, mixing and matching on the fly. How are the creature's initial weights set?  What rules drive how the weights change over time?
 * Complex systems can be nested. Can you design a single creature out of a flock of boids?  And can you then make a flock of those creatures?
 
 ### Directions
