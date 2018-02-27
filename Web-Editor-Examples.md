@@ -58,7 +58,7 @@
 * [5.2: Falling boxes hitting boundaries](http://alpha.editor.p5js.org/natureofcode/sketches/Hydt7j7Og)
 * [5.3: ChainShape with three hard-coded vertices](http://alpha.editor.p5js.org/natureofcode/sketches/HyzmEoXux)
 * [5.4: Polygon shapes](http://alpha.editor.p5js.org/natureofcode/sketches/S1HbHimug)
-* [5.5: Multiple shapes on one body](http://alpha.editor.p5js.org/natureofcode/sketches/H19oriQ_e)
+* [5.5: Multiple shapes on one body](http://alpha.editor.p5js.org/natureofcode/sketches/HkTRFpMdz)
 * [5.6: DistanceJoint](http://alpha.editor.p5js.org/natureofcode/sketches/r1OJKj7Ox)
 * [5.7: Spinning Windmill](http://alpha.editor.p5js.org/natureofcode/sketches/rJk9tjQ_e)
 * [5.8: MouseJoint demonstration](http://alpha.editor.p5js.org/natureofcode/sketches/Bysr9jXOl)
