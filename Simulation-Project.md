@@ -24,7 +24,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Yen --[liquid but not a timer yet](https://web.hosting.nyu.edu/nature-of-code/liquid-timer/)
 * James -- [letterpress](http://www.jhjameshuang.com/blog/noc/week6/)
 * Kai --
-* Lucas --
+* Lucas -- [Gravitational Fields](https://lkkchung.github.io/Orbital-Slingshot-w-Matter.js/)
 * Alice -- [typographic experiments](http://www.alicehgsun.xyz/category/nature-of-code/) [(blog is down)](https://github.com/alicehgsun/NOC18)
 * Dominick --
 * Lin -- [Flow field flocking](https://linzhangcs.github.io/blog/natureofcode/2018/03/04/flocking.html)
