@@ -38,4 +38,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Simon --
 * Jesse --
 * Sam --
-* Heng --
+* Heng -- [Snow in Space](http://alpha.editor.p5js.org/Normandanny/sketches/SkOeIhoOM)  The backgorund is fine on my computer but not on p5 editor...don't know why
