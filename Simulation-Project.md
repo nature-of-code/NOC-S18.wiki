@@ -29,7 +29,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Dominick --
 * Lin --
 * Yu-Hao --
-* Zohreh --
+* Zohreh -- [Snow Dance] (http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
 * Aidan --
 * Effy --
 * Yeonhee --
