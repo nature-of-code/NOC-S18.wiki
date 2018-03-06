@@ -33,7 +33,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Aidan -- [Sheep Dog! (herding behavior)](https://www.aidanjnelson.com/posts/nature-of-code/herding-agents/)
 * Effy --
 * Yeonhee --
-* Tong --
+* Tong -- [flocking simulation](http://tornote.com/Nature-Of-Code/noc05-flocking-simulation/)
 * Zahra --
 * Simon --
 * Jesse --
