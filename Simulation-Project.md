@@ -34,7 +34,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Effy --
 * Yeonhee -- [T-2000](https://github.com/yeony102/noc2018/tree/master/Week06)
 * Tong -- [flocking simulation](http://tornote.com/Nature-Of-Code/noc05-flocking-simulation/)
-* Zahra --
+* Zahra --[Cider Production:Step2-Washing/Sorting](http://alpha.editor.p5js.org/zahrak/sketches/HkWhzmndM),blog(https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Simon --
 * Jesse --
 * Sam -- [Bubble sheet & Breathing Bubbles](http://www.samuelchasan.com/nature-of-code/2018/3/5/simulation-assignment)
