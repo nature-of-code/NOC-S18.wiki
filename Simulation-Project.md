@@ -26,7 +26,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Kai --
 * Lucas -- [Gravitational Fields](https://lkkchung.github.io/Orbital-Slingshot-w-Matter.js/)
 * Alice -- [typographic experiments](http://www.alicehgsun.xyz/category/nature-of-code/) [(blog is down)](https://github.com/alicehgsun/NOC18)
-* Dominick --
+* Dominick -- [MaxMSParticles](https://patchbae.github.io/MaxMSParticles/)
 * Lin -- [Flow field flocking](https://linzhangcs.github.io/blog/natureofcode/2018/03/04/flocking.html)
 * Yu-Hao -- [Tears](http://www.yuhaoko.com/2018/03/06/tears/)
 * Zohreh -- [Snow Dance](http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
