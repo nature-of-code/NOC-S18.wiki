@@ -21,7 +21,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 
 ### Post your work
 * Name -- [project name](project url) 
-* Yen --
+* Yen --[liquid but not a timer yet](https://web.hosting.nyu.edu/nature-of-code/liquid-timer/)
 * James --
 * Kai --
 * Lucas --
