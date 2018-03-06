@@ -30,7 +30,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Lin --
 * Yu-Hao --
 * Zohreh -- [Snow Dance](http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
-* Aidan --
+* Aidan -- [Sheep Dog! (herding behavior)](https://www.aidanjnelson.com/posts/nature-of-code/herding-agents/)
 * Effy --
 * Yeonhee --
 * Tong --
