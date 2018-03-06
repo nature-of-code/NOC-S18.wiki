@@ -28,7 +28,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Alice --
 * Dominick --
 * Lin --
-* Yu-Hao --
+* Yu-Hao -- [Tears](http://www.yuhaoko.com/2018/03/06/tears/)
 * Zohreh -- [Snow Dance](http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
 * Aidan -- [Sheep Dog! (herding behavior)](https://www.aidanjnelson.com/posts/nature-of-code/herding-agents/)
 * Effy --
