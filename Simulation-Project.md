@@ -36,6 +36,6 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Tong -- [flocking simulation](http://tornote.com/Nature-Of-Code/noc05-flocking-simulation/)
 * Zahra --[CiderProduction:Step 2-Washing and Sorting](http://alpha.editor.p5js.org/zahrak/sketches/HkWhzmndM), [blog](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Simon --
-* Jesse --
+* Jesse -- [River Flowfields](https://github.com/jps723/River-flowfields)
 * Sam -- [Bubble sheet & Breathing Bubbles](http://www.samuelchasan.com/nature-of-code/2018/3/5/simulation-assignment)
 * Heng -- [Snow in Space](http://alpha.editor.p5js.org/Normandanny/sketches/SkOeIhoOM)  The backgorund is fine on my computer but not on p5 editor...don't know why
