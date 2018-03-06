@@ -31,7 +31,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Yu-Hao -- [Tears](http://www.yuhaoko.com/2018/03/06/tears/)
 * Zohreh -- [Snow Dance](http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
 * Aidan -- [Sheep Dog! (herding behavior)](https://www.aidanjnelson.com/posts/nature-of-code/herding-agents/)
-* Effy --
+* Effy -- [Van Gogh Flowfield](https://wp.me/p4Nv2h-e1)
 * Yeonhee -- [T-2000](https://github.com/yeony102/noc2018/tree/master/Week06)
 * Tong -- [flocking simulation](http://tornote.com/Nature-Of-Code/noc05-flocking-simulation/)
 * Zahra --[CiderProduction:Step 2-Washing and Sorting](http://alpha.editor.p5js.org/zahrak/sketches/HkWhzmndM), [blog](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
