@@ -32,7 +32,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Zohreh -- [Snow Dance](http://alpha.editor.p5js.org/zz1971/sketches/HJSsX5s_f)
 * Aidan -- [Sheep Dog! (herding behavior)](https://www.aidanjnelson.com/posts/nature-of-code/herding-agents/)
 * Effy --
-* Yeonhee --
+* Yeonhee -- [T-2000](https://github.com/yeony102/noc2018/tree/master/Week06)
 * Tong -- [flocking simulation](http://tornote.com/Nature-Of-Code/noc05-flocking-simulation/)
 * Zahra --
 * Simon --
