@@ -25,7 +25,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * James -- [letterpress](http://www.jhjameshuang.com/blog/noc/week6/)
 * Kai --
 * Lucas --
-* Alice -- [typographic experiments](http://www.alicehgsun.xyz/category/nature-of-code/)
+* Alice -- [typographic experiments](http://www.alicehgsun.xyz/category/nature-of-code/) [blog is down](https://github.com/alicehgsun/NOC18)
 * Dominick --
 * Lin -- [Flow field flocking](https://linzhangcs.github.io/blog/natureofcode/2018/03/04/flocking.html)
 * Yu-Hao -- [Tears](http://www.yuhaoko.com/2018/03/06/tears/)
