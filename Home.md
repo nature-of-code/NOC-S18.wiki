@@ -1,9 +1,10 @@
 # Assignments
-* [Week 1](https://github.com/shiffman/NOC-S18/wiki/Homework-1)
-* [Week 2](https://github.com/shiffman/NOC-S18/wiki/Homework-2)
-* [Week 3](https://github.com/shiffman/NOC-S18/wiki/Homework-3)
-* [Week 4](https://github.com/shiffman/NOC-S18/wiki/Homework-4)
+* [Assignment 1](https://github.com/shiffman/NOC-S18/wiki/Homework-1)
+* [Assignment 2](https://github.com/shiffman/NOC-S18/wiki/Homework-2)
+* [Assignment 3](https://github.com/shiffman/NOC-S18/wiki/Homework-3)
+* [Assignment 4](https://github.com/shiffman/NOC-S18/wiki/Homework-4)
 * [Simulation Project](https://github.com/shiffman/NOC-S18/wiki/Simulation-Project)
+* [Assignment 5](https://github.com/shiffman/NOC-S18/wiki/Homework-5)
 
 # Other
 * [Web Editor Example Links](https://github.com/shiffman/NOC-S18/wiki/Web-Editor-Examples)
