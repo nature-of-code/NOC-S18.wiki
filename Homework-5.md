@@ -1,6 +1,4 @@
-# Genetic Algorithms!
-
-## Exercise Ideas / Suggestions
+## Genetic Algorithms!
 The assignment is to put your own creative "spin" on one of the examples (or create your own new example). Here are some suggestions but by no means do you need to stick to them.
 * Using the Shakespeare monkey example, try evolving a sequence of something other than characters -- geometry, musical notes, pixels, etc.
 * In [Jer Thorp’s original Smart Rockets](http://www.blprnt.com/smartrockets/) each rocket only gets five thrusters (of any direction and strength) that follow a firing sequence (of arbitrary length). Jer’s simulation also gives the rockets a finite amount of fuel. Can you add these elements to the simulation?
