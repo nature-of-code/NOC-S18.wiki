@@ -23,7 +23,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Name -- [project name](project url) 
 * Yen --[liquid but not a timer yet](https://web.hosting.nyu.edu/nature-of-code/liquid-timer/)
 * James -- [letterpress](http://www.jhjameshuang.com/blog/noc/week6/)
-* Kai --
+* Kai -- [Mind Blowing](http://www.hungkaiche.com/2018/03/20/nature-of-code-mind-blow/)
 * Lucas -- [Gravitational Fields](https://lkkchung.github.io/Orbital-Slingshot-w-Matter.js/)
 * Alice -- [typographic experiments](http://www.alicehgsun.xyz/category/nature-of-code/) [(blog is down)](https://github.com/alicehgsun/NOC18)
 * Dominick -- [MaxMSParticles](https://patchbae.github.io/MaxMSParticles/)
