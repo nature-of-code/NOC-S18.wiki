@@ -6,6 +6,11 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Create an interface for any of the examples that allows you to pause/restart the simulation, adjust parameters on the fly, and more.
 * In [Jer Thorp’s original Smart Rockets](http://www.blprnt.com/smartrockets/) each rocket only gets five thrusters (of any direction and strength) that follow a firing sequence (of arbitrary length). Jer’s simulation also gives the rockets a finite amount of fuel. Can you add these elements to the simulation?
 
+As an alternative you are also welcome to complete an assignment related to the [QuadTree example](https://github.com/shiffman/NOC-S18/blob/master/week8/QuadTree.md):
+* Make a version of the [QuadTree optimization example](https://github.com/shiffman/NOC-S18/tree/master/week8/quadtree_collisions) for [Flocking](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp06_agents/NOC_6_09_Flocking).
+* Visualize a QuadTree in a non-traditional way.
+* Create a "pixelated" image with a QuadTree.
+
 ### Directions
 * Document your work on the web and link to it below.  
 * Add any questions below:
