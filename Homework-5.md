@@ -17,3 +17,24 @@ As an alternative you are also welcome to complete an assignment related to the 
 
 ### Questions
 * Seems like the P5 `random([])` function doesn't really work. To select parents from the matingPool, I still have to pick a random index number from the matingPool and then make it a parent - Effy
+
+### Post your work
+* Name -- [project name](blog post or sketch running in browser url) 
+* Yen --
+* James -- 
+* Kai -- 
+* Lucas -- 
+* Alice -- 
+* Dominick -- 
+* Lin -- 
+* Yu-Hao -- 
+* Zohreh -- 
+* Aidan -- 
+* Effy --
+* Yeonhee -- 
+* Tong --
+* Zahra --
+* Simon --
+* Jesse --
+* Sam -- 
+* Heng --
