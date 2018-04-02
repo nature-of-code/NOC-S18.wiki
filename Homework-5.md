@@ -29,7 +29,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Lin -- 
 * Yu-Hao -- 
 * Zohreh -- 
-* Aidan -- 
+* Aidan -- [Evolving Images](https://www.aidanjnelson.com/blog/nature-of-code/genetic-algorithms/)
 * Effy --
 * Yeonhee -- 
 * Tong --
