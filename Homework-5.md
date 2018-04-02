@@ -16,4 +16,4 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Add any questions below:
 
 ### Questions
-* Seems like the P5 random([]) function doesn't really work. To select parents from the matingPool, I still have to pick a random index number from the matingPool and then make it a parent - Effy
+* Seems like the P5 `random([])` function doesn't really work. To select parents from the matingPool, I still have to pick a random index number from the matingPool and then make it a parent - Effy
