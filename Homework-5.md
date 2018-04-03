@@ -32,7 +32,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Aidan -- [Evolving Images](https://www.aidanjnelson.com/blog/nature-of-code/genetic-algorithms/)
 * Effy --
 * Yeonhee -- 
-* Tong --
+* Tong -- [Smart Rocket With Path](http://tornote.com/Nature-Of-Code/noc08-smart-rocket/)
 * Zahra --
 * Simon --
 * Jesse --
