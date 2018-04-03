@@ -22,7 +22,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Name -- [project name](blog post or sketch running in browser url) 
 * Yen --[DEFINE FED AS AN EGG](http://alpha.editor.p5js.org/Yen168/sketches/HkTNMxWsz)
 * James -- 
-* Kai -- 
+* Kai --[Hair](http://www.hungkaiche.com/2018/04/03/nature-of-code-hair-rocket/?preview_id=451&preview_nonce=29b84240c0&_thumbnail_id=-1&preview=true) 
 * Lucas -- 
 * Alice -- 
 * Dominick -- [Red/Blue Seeker](https://patchbae.github.io/RB-Seeker/)
