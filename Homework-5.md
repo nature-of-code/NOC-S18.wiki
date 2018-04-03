@@ -19,8 +19,8 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Seems like the P5 `random([])` function doesn't really work. To select parents from the matingPool, I still have to pick a random index number from the matingPool and then make it a parent - Effy
 
 ### Post your work
-* Name -- [project name](blog post or sketch running in browser url) 
-* Yen --[DEFINE FED AS AN EGG](http://alpha.editor.p5js.org/Yen168/sketches/HkTNMxWsz)
+* Name -- [project name](blog post or sketch running in browser url)
+* Yen --[DEFINE FED AS AN EGG](http://alpha.editor.p5js.org/Yen168/sketches/HkTNMxWsz) | [video](https://web.hosting.nyu.edu/nature-of-code/fed-is-egg-with-tone-js-weasel-program/)
 * James -- 
 * Kai --[Hair](http://www.hungkaiche.com/2018/04/03/nature-of-code-hair-rocket/?preview_id=451&preview_nonce=29b84240c0&_thumbnail_id=-1&preview=true) 
 * Lucas -- 
