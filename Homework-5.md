@@ -25,7 +25,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Kai -- 
 * Lucas -- 
 * Alice -- 
-* Dominick -- 
+* Dominick -- [Red/Blue Seeker](https://patchbae.github.io/RB-Seeker/)
 * Lin -- 
 * Yu-Hao -- 
 * Zohreh -- 
