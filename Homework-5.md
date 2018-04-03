@@ -20,7 +20,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 
 ### Post your work
 * Name -- [project name](blog post or sketch running in browser url) 
-* Yen --
+* Yen --[DEFINE FED AS AN EGG](http://alpha.editor.p5js.org/Yen168/sketches/HkTNMxWsz)
 * James -- 
 * Kai -- 
 * Lucas -- 
