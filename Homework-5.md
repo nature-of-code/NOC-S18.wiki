@@ -31,7 +31,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Zohreh -- 
 * Aidan -- [Evolving Images](https://www.aidanjnelson.com/blog/nature-of-code/genetic-algorithms/)
 * Effy --
-* Yeonhee -- 
+* Yeonhee -- [Interactive Selection](https://github.com/yeony102/noc2018/tree/master/Week08) 
 * Tong -- [Smart Rocket With Path](http://tornote.com/Nature-Of-Code/noc08-smart-rocket/)
 * Zahra --
 * Simon --
