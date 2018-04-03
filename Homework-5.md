@@ -30,7 +30,7 @@ As an alternative you are also welcome to complete an assignment related to the 
 * Yu-Hao -- 
 * Zohreh -- 
 * Aidan -- [Evolving Images](https://www.aidanjnelson.com/blog/nature-of-code/genetic-algorithms/)
-* Effy --
+* Effy -- [Artistic Smart Rockets](https://effyfan.com/2018/04/02/w9-genetic-algorithm/)
 * Yeonhee -- [Interactive Selection](https://github.com/yeony102/noc2018/tree/master/Week08) 
 * Tong -- [Smart Rocket With Path](http://tornote.com/Nature-Of-Code/noc08-smart-rocket/)
 * Zahra --[Modified Ecosystem](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
