@@ -5,6 +5,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
   * Create a progress bar for training and testing using the `draw()` loop.
   * Add more training data (for additional categories)
   * Can you figure out a way to "save the model" as a JSON file for loading later?
+  * What other image datasets could you use?
 * Taking inspiration from the [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) series, can you visualize a neural network? (Even with just pretend data). This [Network Animation](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp10_nn/NOC_10_04_NetworkAnimation) example might help you get started.
 
 ### Directions
