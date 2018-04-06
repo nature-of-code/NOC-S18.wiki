@@ -5,7 +5,7 @@
 * [Assignment 4](https://github.com/shiffman/NOC-S18/wiki/Homework-4)
 * [Simulation Project](https://github.com/shiffman/NOC-S18/wiki/Simulation-Project)
 * [Assignment 5](https://github.com/shiffman/NOC-S18/wiki/Homework-5)
-* [Assignment 6](https://github.com/shiffman/NOC-S18/wiki/Homework-5)
+* [Assignment 6](https://github.com/shiffman/NOC-S18/wiki/Homework-6)
 
 # Other
 * [Web Editor Example Links](https://github.com/shiffman/NOC-S18/wiki/Web-Editor-Examples)
