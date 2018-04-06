@@ -6,6 +6,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
   * Add more training data (for additional categories)
   * Can you figure out a way to "save the model" as a JSON file for loading later?
   * What other image datasets could you use?
+* Continue the [Color Predictor](https://github.com/shiffman/NOC-S18/tree/master/week9/nn_inclass) code from in class. Can you build out your own working, interactive version? For reference, here is [Jabril's live stream explaining the color predictor](https://www.youtube.com/watch?v=L9InSe46jkw) as well as a [a very silly video about it](https://youtu.be/KO7W0Qq8yUE).
 * Taking inspiration from the [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) series, can you visualize a neural network? (Even with just pretend data). This [Network Animation](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/tree/master/chp10_nn/NOC_10_04_NetworkAnimation) example might help you get started.
 
 ### Directions
