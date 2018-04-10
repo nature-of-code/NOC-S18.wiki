@@ -34,7 +34,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Zohreh -- 
 * Aidan -- [(Attempted) Steering](https://www.aidanjnelson.com/blog/nature-of-code/neural-networks/)
 * Effy --
-* Yeonhee -- 
+* Yeonhee -- [Colooooooors!](https://github.com/yeony102/noc2018/tree/master/Week09)
 * Tong --
 * Zahra --[3-Color Predictor](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Simon --
