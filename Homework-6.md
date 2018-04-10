@@ -19,7 +19,8 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Add any questions below:
 
 ### Questions
-* How might I implement back propogation? --Lucas
+* How might I implement backpropagation? --Lucas
+* How do we know if this is working? --Lucas
 
 ### Post your work
 * Name -- [project name](blog post or sketch running in browser url) 
