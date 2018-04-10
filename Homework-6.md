@@ -32,7 +32,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Lin -- 
 * Yu-Hao -- 
 * Zohreh -- 
-* Aidan -- 
+* Aidan -- [(Attempted) Steering](https://www.aidanjnelson.com/blog/nature-of-code/neural-networks/)
 * Effy --
 * Yeonhee -- 
 * Tong --
