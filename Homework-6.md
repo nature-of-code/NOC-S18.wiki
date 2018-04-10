@@ -30,7 +30,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Alice -- 
 * Dominick -- 
 * Lin -- 
-* Yu-Hao -- 
+* Yu-Hao -- [Color Predictor_Complementary](http://alpha.editor.p5js.org/yuhaokosteven/sketches/SyEtxJqjz)
 * Zohreh -- 
 * Aidan -- [(Attempted) Steering](https://www.aidanjnelson.com/blog/nature-of-code/neural-networks/)
 * Effy --
