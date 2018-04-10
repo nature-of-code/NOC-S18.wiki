@@ -19,7 +19,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Add any questions below:
 
 ### Questions
-* your question here -- name
+* How might I implement back propogation? --Lucas
 
 ### Post your work
 * Name -- [project name](blog post or sketch running in browser url) 
