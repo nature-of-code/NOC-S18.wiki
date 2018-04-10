@@ -33,7 +33,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Yu-Hao -- [Color Predictor_Complementary](http://alpha.editor.p5js.org/yuhaokosteven/sketches/SyEtxJqjz)
 * Zohreh -- 
 * Aidan -- [(Attempted) Steering](https://www.aidanjnelson.com/blog/nature-of-code/neural-networks/)
-* Effy --
+* Effy --  [Single Perceptron](https://effyfan.com/2018/04/10/w10-neural-networks/)
 * Yeonhee -- [Colooooooors!](https://github.com/yeony102/noc2018/tree/master/Week09)
 * Tong --
 * Zahra --[3-Color Predictor](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
