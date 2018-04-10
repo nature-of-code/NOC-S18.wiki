@@ -24,7 +24,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 ### Post your work
 * Name -- [project name](blog post or sketch running in browser url) 
 * Yen --
-* James -- 
+* James -- [Doodle Classification Testing](http://www.jhjameshuang.com/blog/noc/week-9-neural-network/)
 * Kai -- 
 * Lucas -- [AI Sandwich Recommender](http://chung.work/blog/2018/04/neural-network-sandwich-maker/)
 * Alice -- 
