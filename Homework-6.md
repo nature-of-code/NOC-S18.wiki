@@ -26,7 +26,7 @@ The assignment is to put your own creative "spin" on one of the examples (or cre
 * Yen --
 * James -- 
 * Kai -- 
-* Lucas -- 
+* Lucas -- [AI Sandwich Recommender](http://chung.work/blog/2018/04/neural-network-sandwich-maker/)
 * Alice -- 
 * Dominick -- 
 * Lin -- 
