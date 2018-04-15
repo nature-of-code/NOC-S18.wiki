@@ -26,3 +26,22 @@ Put together final project proposal. It's up to you to best present your idea, b
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Proposal Links
+* Name -- [project name](blog post or presentation documentation) 
+* Yen --
+* James --
+* Kai -- 
+* Lucas -- 
+* Alice -- 
+* Dominick -- 
+* Lin -- 
+* Yu-Hao -- 
+* Zohreh -- 
+* Aidan --
+* Effy --  
+* Yeonhee -- 
+* Tong --
+* Zahra --
+* Simon --
+* Jesse --
+* Sam -- 
+* Heng --
