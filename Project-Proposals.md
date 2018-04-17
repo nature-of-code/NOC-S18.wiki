@@ -32,7 +32,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Zohreh -- [A window to the world!](https://wp.nyu.edu/zohreh/2018/04/17/week-7-3/)
 * Yeonhee -- [Final Project Ideas](http://www.yeonheelee.com/week10-final-project-idea/)
 * Yu-Hao -- [Final Project](http://www.yuhaoko.com/2018/04/17/nature-of-code_final-project-proposal/)
-* Kai -- [EmoChat](http://www.hungkaiche.com/2018/04/17/nature-of-code-emochat/?preview_id=462&preview_nonce=397992e071&_thumbnail_id=-1&preview=true)
+* Kai -- [EmoChat](http://www.hungkaiche.com/2018/04/17/nature-of-code-emochat/?)
 * Heng -- [Final Project Proposal](https://www.stardusteleven.com/?p=580&preview=true)
 * Alice -- [In progress](https://alicehgsun.github.io/QH18/) | [idea](http://www.alicehgsun.xyz/quant-humanists/proposal/)
 * Effy -- [Final Proposal](https://effyfan.com/2018/04/17/w11-nature-of-code-final-proposal/)
