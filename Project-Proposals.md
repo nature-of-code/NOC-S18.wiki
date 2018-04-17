@@ -44,4 +44,4 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * James -- [Final Project](http://www.jhjameshuang.com/blog/noc/final-project-proposal-2/)
 * Dominick -- [Final Ideas](https://patchbae.github.io/Final-Ideas/)
 * Jesse -- [Final Project Proposal(s)](https://jessesimpson.tumblr.com/post/173017993314/final-project-proposals)
-* Sam --
+* Sam -- [ideas](http://www.samuelchasan.com/nature-of-code/)
