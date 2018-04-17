@@ -41,7 +41,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Lucas --
 * Zahra --[Final Project Ideas](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Lin -- [Gratitude Forest](https://linzhangcs.github.io/blog/natureofcode/2018/04/15/gratitudeforest.html)
-* James --
+* James -- [Final Project](http://www.jhjameshuang.com/blog/noc/final-project-proposal-2/)
 * Dominick -- [Final Ideas](https://patchbae.github.io/Final-Ideas/)
 * Jesse -- [Final Project Proposal(s)](https://jessesimpson.tumblr.com/post/173017993314/final-project-proposals)
 * Sam --
