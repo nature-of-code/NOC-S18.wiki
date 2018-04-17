@@ -42,6 +42,6 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Zahra --
 * Lin --
 * James --
-* Dominick --
+* Dominick -- [Final Ideas](https://patchbae.github.io/Final-Ideas/)
 * Jesse -- [Final Project Proposal(s)](https://jessesimpson.tumblr.com/post/173017993314/final-project-proposals)
 * Sam --
