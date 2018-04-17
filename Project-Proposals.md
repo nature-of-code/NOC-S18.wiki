@@ -35,7 +35,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Kai -- [EmoChat](http://www.hungkaiche.com/2018/04/17/nature-of-code-emochat/?preview_id=462&preview_nonce=397992e071&_thumbnail_id=-1&preview=true)
 * Heng -- [Final Project Proposal](https://www.stardusteleven.com/?p=580&preview=true)
 * Alice -- [In progress](https://alicehgsun.github.io/QH18/) | [idea](http://www.alicehgsun.xyz/quant-humanists/proposal/)
-* Effy --
+* Effy -- [Final Proposal](https://effyfan.com/2018/04/17/w11-nature-of-code-final-proposal/)
 * Tong -- [Final Project Idea](http://tornote.com/Nature-Of-Code/Final-project-proposal/)
 * Aidan -- [ideas](https://docs.google.com/presentation/d/1Fa6ef06xQCV4_fcZx64JlKyhLI5w9LWjwuZQ4n0fTqs/edit?usp=sharing)
 * Lucas -- [Digital Fern](http://chung.work/blog/2018/04/the-digital-fern/)
