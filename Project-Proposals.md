@@ -28,7 +28,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 ### Proposal Links
 * Name -- [project name](blog post or presentation documentation) 
 * Yen -- [Edo ergo sum](https://web.hosting.nyu.edu/nature-of-code/final-project-proposals/)
-* Simon --
+* Simon -- [Project proposal](http://www.simonmarqvard.com/2018/04/17/nature-of-code-finals-proposal/)
 * Zohreh -- [A window to the world!](https://wp.nyu.edu/zohreh/2018/04/17/week-7-3/)
 * Yeonhee -- [Final Project Ideas](http://www.yeonheelee.com/week10-final-project-idea/)
 * Yu-Hao --
