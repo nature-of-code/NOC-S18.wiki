@@ -33,7 +33,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Yeonhee -- [Final Project Ideas](http://www.yeonheelee.com/week10-final-project-idea/)
 * Yu-Hao --
 * Kai -- [EmoChat](http://www.hungkaiche.com/2018/04/17/nature-of-code-emochat/?preview_id=462&preview_nonce=397992e071&_thumbnail_id=-1&preview=true)
-* Heng --
+* Heng -- [Final Project Proposal](https://www.stardusteleven.com/?p=580&preview=true)
 * Alice -- [In progress](https://alicehgsun.github.io/QH18/) | [idea](http://www.alicehgsun.xyz/quant-humanists/proposal/)
 * Effy --
 * Tong --
