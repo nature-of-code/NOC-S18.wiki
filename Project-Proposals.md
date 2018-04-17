@@ -38,7 +38,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Effy --
 * Tong -- [Final Project Idea](http://tornote.com/Nature-Of-Code/Final-project-proposal/)
 * Aidan -- [ideas](https://docs.google.com/presentation/d/1Fa6ef06xQCV4_fcZx64JlKyhLI5w9LWjwuZQ4n0fTqs/edit?usp=sharing)
-* Lucas --
+* Lucas -- [Digital Fern](http://chung.work/blog/2018/04/the-digital-fern/)
 * Zahra --[Final Project Ideas](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Lin -- [Gratitude Forest](https://linzhangcs.github.io/blog/natureofcode/2018/04/15/gratitudeforest.html)
 * James -- [Final Project](http://www.jhjameshuang.com/blog/noc/final-project-proposal-2/)
