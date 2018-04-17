@@ -34,7 +34,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Yu-Hao --
 * Kai --
 * Heng --
-* Alice --
+* Alice -- [In progress](https://alicehgsun.github.io/QH18/) | [idea](http://www.alicehgsun.xyz/quant-humanists/proposal/)
 * Effy --
 * Tong --
 * Aidan --
