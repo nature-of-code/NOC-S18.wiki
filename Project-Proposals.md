@@ -36,7 +36,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Heng -- [Final Project Proposal](https://www.stardusteleven.com/?p=580&preview=true)
 * Alice -- [In progress](https://alicehgsun.github.io/QH18/) | [idea](http://www.alicehgsun.xyz/quant-humanists/proposal/)
 * Effy --
-* Tong --
+* Tong -- [Final Project Idea](http://tornote.com/Nature-Of-Code/Final-project-proposal/)
 * Aidan --
 * Lucas --
 * Zahra --[Final Project Ideas](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
