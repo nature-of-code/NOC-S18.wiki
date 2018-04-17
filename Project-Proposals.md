@@ -39,7 +39,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Tong --
 * Aidan --
 * Lucas --
-* Zahra --
+* Zahra --[Final Project Ideas](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * Lin --
 * James --
 * Dominick -- [Final Ideas](https://patchbae.github.io/Final-Ideas/)
