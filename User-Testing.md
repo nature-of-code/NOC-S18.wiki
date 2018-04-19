@@ -7,8 +7,10 @@ It's up to you to design your "user testing".  It can mean something different f
 If you are not sure how to design your testing, e-mail me and we'll discuss.
 
 ### Group A Presenters: 12:10 - 1:10
+* Zohreh, Aidan, Alice, Lucas, James, Tong, Yen, Heng, Dominick,
 
 ### Group B Presenters: 1:25 - 2:25
+* Jesse, Zahra, Yu-Hao, Simon, Sam, Lin, Yeonhee, Kai, Effy
 
 ### 2:25 - 2:40
 * Course evaluations
