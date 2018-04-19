@@ -7,6 +7,7 @@
 * [Assignment 5](https://github.com/shiffman/NOC-S18/wiki/Homework-5)
 * [Assignment 6](https://github.com/shiffman/NOC-S18/wiki/Homework-6)
 * [Final Project Proposals](https://github.com/shiffman/NOC-S18/wiki/Project-Proposals)
+* [User Testing](https://github.com/shiffman/NOC-S18/wiki/User-Testing)
 
 # Other
 * [Web Editor Example Links](https://github.com/shiffman/NOC-S18/wiki/Web-Editor-Examples)
