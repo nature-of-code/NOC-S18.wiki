@@ -12,3 +12,22 @@
 * If you are presenting outside of room 50, please indicate below.
 
 ## Final Project Documentation
+* Sam -
+* Lin -
+* Yeonhee -
+* Zohreh -
+* Dominick -
+* Zahra -
+* James -
+* Effy -
+* Yu-Hao -
+* BREAK
+* Lucas -
+* Yen -
+* Heng -
+* Kai -
+* Jesse -
+* Aidan -
+* Tong -
+* Alice -
+* Simon -
