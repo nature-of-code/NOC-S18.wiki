@@ -1,4 +1,4 @@
-* Final project presentations are **Tuesday, May 1st**. In class presentations will be approximately 6-7 minutes each, I will be strict about the time to keep everything fair. 
+* Final project presentations are **Tuesday, May 1st**. In class presentations will be approximately 6 minutes each, I will be strict about the time to keep everything fair. 
 * Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, May 11**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
