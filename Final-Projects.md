@@ -12,7 +12,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Sam - [Tai Chi Particle Control](http://www.samuelchasan.com/nature-of-code/)
 * Lin -
 * Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
-* Zohreh -
+* Simon -
 * Dominick -
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James -
@@ -27,4 +27,4 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Aidan - [More Sheep Dogs!](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit?usp=sharing)
 * Tong -
 * Alice -
-* Simon -
+* Zohreh -
