@@ -9,7 +9,7 @@
 
 ## Presentation Order / Final Project Documentation Links
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
-* Sam - [Tai-Chi Particle Control](http://www.samuelchasan.com/nature-of-code/)
+* Sam - [Tai Chi Particle Control](http://www.samuelchasan.com/nature-of-code/)
 * Lin -
 * Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
 * Zohreh -
