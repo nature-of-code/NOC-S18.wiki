@@ -20,7 +20,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Yu-Hao -
 * BREAK
 * Lucas -
-* Yen - (My 66% unfinished BBQ receipts cooked with machine)[https://web.hosting.nyu.edu/nature-of-code/unfinished-bbq-project/]
+* Yen - (https://web.hosting.nyu.edu/nature-of-code/unfinished-bbq-project/)[My 66% unfinished BBQ receipts cooked with machine]
 * Heng -
 * Kai -
 * Jesse -
