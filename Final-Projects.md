@@ -16,7 +16,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Dominick -
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James -
-* Effy - [Randomize](172.16.226.245:8000), [Optimizer](172.16.226.245:9000)
+* Effy - 
 * Yu-Hao -
 * BREAK
 * Lucas -
