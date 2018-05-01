@@ -14,7 +14,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
 * Zohreh -
 * Dominick -
-* Zahra -
+* Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James -
 * Effy -
 * Yu-Hao -
