@@ -24,7 +24,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Heng -
 * Kai -
 * Jesse -
-* Aidan -
+* Aidan - [More Sheep Dogs!](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit?usp=sharing)
 * Tong -
 * Alice -
 * Simon -
