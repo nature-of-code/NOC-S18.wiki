@@ -25,6 +25,6 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Kai -
 * Jesse -
 * Aidan - [More Sheep Dogs!](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit?usp=sharing)
-* Tong -
+* Tong -[The creature](http://tornote.com/Nature-Of-Code/noc-final/)
 * Alice -
 * Zohreh -
