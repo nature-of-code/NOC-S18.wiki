@@ -11,7 +11,7 @@
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
 * Sam -
 * Lin -
-* Yeonhee -
+* Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
 * Zohreh -
 * Dominick -
 * Zahra -
