@@ -21,7 +21,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * BREAK
 * Lucas -
 * Yen - [My 66% unfinished BBQ receipts cooked with machine](https://web.hosting.nyu.edu/nature-of-code/unfinished-bbq-project/)
-* Heng -
+* Heng - [GA and NN in Three.js](https://www.stardusteleven.com/2018/04/17/nature-of-code-final-project-proposals/)
 * Kai -
 * Jesse -
 * Aidan - [More Sheep Dogs!](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit?usp=sharing)
