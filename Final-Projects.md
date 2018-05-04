@@ -17,7 +17,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James -
 * Effy - 
-* Yu-Hao -
+* Yu-Hao - [Jumping Game - Chrome Extension] (http://www.yuhaoko.com/2018/05/03/nature-of-code-final-project/)
 * BREAK
 * Lucas -
 * Yen - [My 66% unfinished BBQ receipts cooked with machine](https://web.hosting.nyu.edu/nature-of-code/unfinished-bbq-project/)
