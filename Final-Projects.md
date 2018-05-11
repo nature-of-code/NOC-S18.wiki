@@ -15,7 +15,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Simon -
 * Dominick -
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
-* James -
+* James - [Style Transfer](http://www.jhjameshuang.com/blog/noc/styletransfer/)
 * Effy - 
 * Yu-Hao -[Jumping Game - Chrome Extension](http://www.yuhaoko.com/2018/05/03/nature-of-code-final-project/)
 * BREAK
