@@ -13,7 +13,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Lin -
 * Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
 * Simon -
-* Dominick -
+* Dominick - [Tonal Gravity](https://patchbae.github.io/Tonal-Gravity/)
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James - [Style Transfer](http://www.jhjameshuang.com/blog/noc/styletransfer/)
 * Effy - 
