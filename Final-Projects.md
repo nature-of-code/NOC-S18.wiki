@@ -12,7 +12,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Sam - [Tai Chi Particle Control](http://www.samuelchasan.com/nature-of-code/)
 * Lin -
 * Yeonhee - [Drawing Machine](http://www.yeonheelee.com/week12-final-project/)
-* Simon -
+* Simon - [Boxes](http://marqvard.com/2018/05/11/Nature-of-Code.html)
 * Dominick - [Tonal Gravity](https://patchbae.github.io/Tonal-Gravity/)
 * Zahra -[Interior Design](https://wp.nyu.edu/zahra_k_itp/the-nature-of-code/)
 * James - [Style Transfer](http://www.jhjameshuang.com/blog/noc/styletransfer/)
